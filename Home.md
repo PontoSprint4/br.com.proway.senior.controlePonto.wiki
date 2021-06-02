@@ -1,1 +1,1 @@
-Welcome to the br.com.proway.senior.controlePonto wiki!
+Wiki do projeto Controle de Ponto.
